@@ -1,8 +1,11 @@
 # Лабораторна робота №1: Сучасні можливості Java та підхід Data-Oriented Programming (DOP)
 
 **Дисципліна:** Розробка програмного забезпечення на платформі Java
+
 **Виконав:** Студент групи ІО-44, Чмуленко Владислав 
+
 **Номер залікової книжки: 4421  
+
 **Варіант:** $V = 4421 \bmod 3 = 2$ (Система сповіщень)
 
 ---
@@ -71,7 +74,10 @@ git clone https://github.com/Miniv812/platform-java-lab1.git
 ## Результати роботи
 
 ### Запуск юніт-тестів у IntelliJ IDEA
+<img width="974" height="268" alt="изображение" src="https://github.com/user-attachments/assets/d7daeac0-7d02-450c-99e3-b45707b33dac" />
 
 ### Виконання тестів у консолі через Gradle
+<img width="974" height="117" alt="изображение" src="https://github.com/user-attachments/assets/9fb4e6ea-f58c-40cc-99b9-d44b9e4d5613" />
 
-### згенерований звіт JUnit 5 з `build/reports/tests/test/index.html`
+### Згенерований звіт JUnit 5 з `build/reports/tests/test/index.html`
+<img width="974" height="383" alt="изображение" src="https://github.com/user-attachments/assets/975297dd-4e7b-465c-9abc-93d664ef38ba" />
